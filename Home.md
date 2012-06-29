@@ -1,6 +1,6 @@
 Welcome to the Minecraft-Bukkit-Mahn42-Framework wiki!
 
-# aktuelle Plugins welches das Framework nutzen
+# aktuelle Plugins welche das Framework nutzen
 * [Buoy](https://github.com/anhalter42/Minecraft-Bukkit-Buoy)
 * [Gates](https://github.com/anhalter42/Minecraft-Bukkit-Gates)
 * [Pump](https://github.com/anhalter42/Minecraft-Bukkit-Pump)
