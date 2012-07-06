@@ -9,6 +9,7 @@ Welcome to the Minecraft-Bukkit-Mahn42-Framework wiki!
 * [Messenger](https://github.com/bart4223/Minecraft-Bukkit-Messenger)
 
 # Funktionen
+* [[Gebäudebeschreibung]]
 * [[Gebäude]]
 * [[Kommandos]]
 
