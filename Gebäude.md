@@ -1,0 +1,2 @@
+# Gebäude
+Das Framework verwaltet eine Liste von [[Gebäudebeschreibung]]en und eine Liste von gebauten Gebäuden welche zu einer Beschreibung passen. Ein Gebäude ist einer Welt (in der es gebaut wurde) zugeordnet. Wurde ein Gebäude gebaut, so muss es noch als Gebäude erkannt (aktiviert) werden. Dies kann durch einen Spieler erfolgen. Dazu muss er ein [Buch](http://de.minecraftwiki.net/wiki/Buch) in die Hand nehmen. Diese Buch wendet er auf einen bestimmten [Block](http://de.minecraftwiki.net/wiki/Block) des Gebäudes an (rechts Click mit Buch auf den Block).
