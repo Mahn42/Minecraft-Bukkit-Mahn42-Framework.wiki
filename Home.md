@@ -7,6 +7,7 @@ Welcome to the Minecraft-Bukkit-Mahn42-Framework wiki!
 * [Circuit](https://github.com/anhalter42/Minecraft-Bukkit-Circuit)
 * [Dynamic World](https://github.com/anhalter42/Minecraft-Bukkit-DynamicWorld)
 * [Messenger](https://github.com/bart4223/Minecraft-Bukkit-Messenger)
+* [Building](https://github.com/anhalter42/Minecraft-Bukkit-Building)
 
 # Funktionen
 * [[Gebäudebeschreibung]]
