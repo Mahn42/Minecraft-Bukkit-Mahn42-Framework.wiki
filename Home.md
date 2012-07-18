@@ -1,6 +1,6 @@
 Welcome to the Minecraft-Bukkit-Mahn42-Framework wiki!
 
-# aktuelle Plugins welche das Framework nutzen
+# Plugins welche das Framework nutzen
 * [Buoy](https://github.com/anhalter42/Minecraft-Bukkit-Buoy)
 * [Gates](https://github.com/anhalter42/Minecraft-Bukkit-Gates)
 * [Pump](https://github.com/anhalter42/Minecraft-Bukkit-Pump)
@@ -8,6 +8,9 @@ Welcome to the Minecraft-Bukkit-Mahn42-Framework wiki!
 * [Dynamic World](https://github.com/anhalter42/Minecraft-Bukkit-DynamicWorld)
 * [Messenger](https://github.com/bart4223/Minecraft-Bukkit-Messenger)
 * [Building](https://github.com/anhalter42/Minecraft-Bukkit-Building)
+
+# Demos auf youtube
+* [Die Schleuse - Eine Einführung](http://www.youtube.com/jL8xQCVMvLE)
 
 # Funktionen
 * [[Gebäudebeschreibung]]
