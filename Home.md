@@ -9,7 +9,7 @@ Welcome to the Minecraft-Bukkit-Mahn42-Framework wiki!
 * [Messenger](https://github.com/bart4223/Minecraft-Bukkit-Messenger)
 * [Building](https://github.com/anhalter42/Minecraft-Bukkit-Building)
 * [Creator](https://github.com/anhalter42/Minecraft-Bukkit-Creator)
-* [PlayerManagement](https://github.com/anhalter42/Minecraft-Bukkit-PlayerManagement)
+* [PlayerManagement](https://github.com/bart4223/Minecraft-Bukkit-PlayerManagement)
 
 # Demos auf youtube
 * [Die Schleuse - Eine Einführung](http://www.youtube.com/jL8xQCVMvLE)
