@@ -7,7 +7,7 @@ Klassifikation von Welten ist die Definition von Einstellungen zu einer Welt. Di
  * default : true
 * generator
 * seed
- default: 0
+ * default: 0
 * type
  * NORMAL, FLAT, VERSION_1_1, LARGE_BIOMES
  * default: FLAT
