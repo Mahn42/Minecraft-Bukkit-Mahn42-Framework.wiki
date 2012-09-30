@@ -7,6 +7,11 @@ Das Framework liefert einige Kommandos zur Administration.
  * classification ist eine vorgefertigter Typ mit den Einstellungen der Welt.
 Diese können in der Config vom Plugin hinterlegt werden.
 Ohne classification wird eine flache Welt ohne Mobs generiert.
+ * Beispiele:
+  - `fw_world_create my_flat_world`
+   - erzeugt eine flache Welt ohne Mobs
+  - `fw_world_create my_nether empty_nether`
+   - erzeugt ein Nether ohne Mobs
 * `fw_world_clist`
   * alle classificationen der Welten auflisten
 * `fw_world_list`
@@ -23,6 +28,9 @@ Ohne classification wird eine flache Welt ohne Mobs generiert.
  * wird nur die Welt angegeben wird an die Spawn Position teleportiert
  * wird keine Welt angegeben bleibt man in der gleichen Welt und teleportiert an die Position
  * wird Welt und Position angegeben wird in diese Welt an die gegebene Position teleportiert
+ * Beispiele:
+  - `fw_tp my_flat_world`
+   - teleport dich in die Welt my_flat_world an den Spawn Punkt dieser Welt
 
 ### Debugging Kommandos
 * `fw_debug <optionname> [true|false]`
