@@ -4,7 +4,7 @@ Das Framework liefert einige Kommandos zur Administration.
  * alias: newworld
  * anlegen einer neuen Welt
  * Welt braucht eineb eindeutigen Name
- * classification ist eine vorgefertigter Typ mit den Einstellungen der Welt.
+ * [classification](WorldClassification) ist eine vorgefertigter Typ mit den Einstellungen der Welt.
 Diese können in der Config vom Plugin hinterlegt werden.
 Ohne classification wird eine flache Welt ohne Mobs generiert.
  * Beispiele:
