@@ -1,0 +1,1 @@
+Einige wenige Sachen kann man in der Konfiguration einstellen.
