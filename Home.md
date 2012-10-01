@@ -17,9 +17,10 @@ Welcome to the Minecraft-Bukkit-Mahn42-Framework wiki!
 * [Die Schleuse - Eine Einführung](http://www.youtube.com/jL8xQCVMvLE)
 
 # Funktionen
+* [[Konfiguration]]
+* [[Kommandos]]
 * [[Gebäudebeschreibung]]
 * [[Gebäude]]
-* [[Kommandos]]
 
 # Hauptklassen:
 * [[DBSet]]
