@@ -22,6 +22,7 @@ Ohne classification wird eine flache Welt ohne Mobs generiert.
 * `fw_world_set <name> <value> [<worldname>]`
  * setzen einer Eigenschaft der aktuellen oder angegebenen Welt
  * Eigenschaften sind alle Werte entsprechend einer [Klassifikation](WorldClassification)
+ * Bsp.: `fw_world_set spawnMonsters false`
 * `fw_set_spawn`
  * spawn punkt der welt setzen
 * fw_save
