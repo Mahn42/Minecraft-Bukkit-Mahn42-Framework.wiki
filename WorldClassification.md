@@ -23,8 +23,14 @@ Klassifikation von Welten ist die Definition von Einstellungen zu einer Welt. Di
 * difficulty
  * PEACEFUL, EASY, NORMAL, HARD
  * default: NORMAL
-* ownInventory
+* ownInventory <-- deprecated, bitte nicht mehr benutzen
  * default: false
+* noInventory
+ * true, false
+ * default: false
+* inventoryName
+ * Name des InventoryStacks, es können mehrere Welten sich einen InventoryStack teilen
+ * soll die Welt einen eigenen InventoryStack haben, so kann einfach der Name der Welt eingetragen werden
 * gameMode
  * CREATIVE, SURVIVAL, ADVENTURE
  * default: CREATIVE
