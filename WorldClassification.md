@@ -20,6 +20,17 @@ Klassifikation von Welten ist die Definition von Einstellungen zu einer Welt. Di
 * spawnAnimals
  * true, false
  * default : false
+* entitySpawnCheck
+ * überprüfen des Spawnens von Mobs/Entities, sollte true sein wenn customEntityTypes oder naturalEntityTypes gesetzt wird
+ * true, false
+ * default: false
+* naturalEntityTypes
+ * Liste der Entities/Mobs die natürlich gespawnt werden können
+ * Bsp. ist entitySpawnCheck:true und  naturalEntityTypes:[CREEPER] so können natürlich nur Creeper spawnen
+ * Am besten ist eine negative Liste: naturalEntityTypes:[all,-CREEPER] bedeutet alles ausser Creeper
+* customEntityTypes
+ * Liste der Entities/Mobs die durch Plugins gespawnt werden können (z.B. Quest Plugin)
+ * ähnlich wie naturalEntityTypes
 * difficulty
  * PEACEFUL, EASY, NORMAL, HARD
  * default: NORMAL
