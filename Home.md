@@ -17,6 +17,9 @@ Welcome to the Minecraft-Bukkit-Mahn42-Framework wiki!
 * [Die Schleuse - Eine Einführung](http://www.youtube.com/jL8xQCVMvLE)
 * [Gates - Eine Einführung in die Welt er Tore](http://www.youtube.com/watch?v=bFAhp5pt91E)
 
+# Downloads
+* [Compilation](https://github.com/Mahn42/Minecraft-Bukkit-Mahn42-Framework/downloads)
+
 # Funktionen
 * [[Konfiguration]]
 * [[Kommandos]]
