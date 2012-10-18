@@ -21,7 +21,7 @@ Ohne classification wird eine flache Welt ohne Mobs generiert.
  * entfernen der Welt, die Welt wird selbst nicht gelöscht. Sie wird nur nicht mehr aktiviert.
 * `fw_world_set <name> <value> [<worldname>]`
  * setzen einer Eigenschaft der aktuellen oder angegebenen Welt
- * Eigenschaften sind alle Werte entsprechend einer Klassifikation
+ * Eigenschaften sind alle Werte entsprechend einer [Klassifikation](WorldClassification)
 * `fw_set_spawn`
  * spawn punkt der welt setzen
 * fw_save
