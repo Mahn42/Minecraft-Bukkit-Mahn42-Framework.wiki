@@ -25,3 +25,13 @@ Beispiel:
         ownInventory: true
         gameMode: CREATIVE
         playerVsPlayer: false
+
+Um Berechtigungen (Permissions) für Gebäudearten zu definieren müssen Einträge in der Sektion `BuildingPermissions` gemacht werden. Hier erfolgt eine Zuordnung von Gebäudearten (als Muster für Gebäudebeschreibungsnamen) und Berechtigungen (Permissionnode).
+Beispiel:
+
+    BuildingPermissions:
+      -
+        name: Settler.*
+        permissions: [User.settler]
+
+Hier wird für alle Gebäude des Siedlerplugins Settler eine Berechtigung "User.settler" zugeordnet. Gibt es diese Berechtigung nicht, wird sie automatisch angelegt.
