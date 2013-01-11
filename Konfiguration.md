@@ -34,4 +34,4 @@ Beispiel:
         name: Settler.*
         permissions: [User.settler]
 
-Hier wird für alle Gebäude des Siedlerplugins Settler eine Berechtigung "User.settler" zugeordnet. Gibt es diese Berechtigung nicht, wird sie automatisch angelegt.
+Hier wird für alle Gebäude des Siedlerplugins Settler eine Berechtigung "User.settler" zugeordnet. Gibt es diese Berechtigung nicht, wird sie automatisch angelegt. Eine Liste der Gebäudearten ist mit `fw_bd_list` abrufbar.
