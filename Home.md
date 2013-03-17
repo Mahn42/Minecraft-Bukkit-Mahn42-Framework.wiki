@@ -11,6 +11,7 @@ Welcome to the Minecraft-Bukkit-Mahn42-Framework wiki!
 * [Creator](https://github.com/anhalter42/Minecraft-Bukkit-Creator) Ändern der Welt [wiki](https://github.com/anhalter42/Minecraft-Bukkit-Creator/wiki)
 * [PlayerManagement](https://github.com/bart4223/Minecraft-Bukkit-PlayerManagement)
 * [Quest](https://github.com/anhalter42/Minecraft-Bukkit-Quest) [wiki](https://github.com/anhalter42/Minecraft-Bukkit-Quest/wiki)
+* [The Settlers](https://github.com/anhalter42/Minecraft-Bukkit-Settler) [wiki](https://github.com/anhalter42/Minecraft-Bukkit-Settler/wiki)
 
 # Demos auf youtube
 * [MAHN42 Kanal](http://www.youtube.com/user/MAHN42)
