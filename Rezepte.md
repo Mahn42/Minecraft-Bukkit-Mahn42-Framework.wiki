@@ -2,4 +2,4 @@
 
 1. Tonklumpen
 
-![](https://github.com/Mahn42/mahn42.github.com/tree/master/images/download-button.png)
+![](https://github.com/Mahn42/mahn42.github.com/blob/master/images/Rezept%20-%20Tonklumpen.png)
