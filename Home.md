@@ -27,6 +27,7 @@ Welcome to the Minecraft-Bukkit-Mahn42-Framework wiki!
 * [[Kommandos]]
 * [[Gebäudebeschreibung]]
 * [[Gebäude]]
+* [[Rezepte]]
 
 # Hauptklassen:
 * [[DBSet]]
